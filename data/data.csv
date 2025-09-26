@@ -1,0 +1,7 @@
+id,fecha,tipo,descripcion,estado,tiempo_resolucion
+1,2025-09-01,incidencia,"Error en el sistema de login",resuelto,2
+2,2025-09-02,solicitud,"Solicitud de creación de usuario",resuelto,1
+3,2025-09-03,incidencia,"Problema con base de datos",pendiente,
+4,2025-09-03,incidencia,"Reporte de caídas del sistema",resuelto,3
+5,2025-09-04,solicitud,"Cambio de permisos",resuelto,1
+6,2025-09-05,incidencia,"Pantalla en blanco al ingresar",resuelto,2

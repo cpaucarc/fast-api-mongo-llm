@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pymongo
+pandas
+motor    # cliente async para MongoDB
+python-multipart  # necesario para subir archivos en FastAPI
+numpy
+torch
+sentence-transformers
